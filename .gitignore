@@ -1,0 +1,23 @@
+# Python virtual environments & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Local SQLite database & generated media storage
+backend/viralscope.db
+backend/*.db
+backend/storage/
+*.log
+
+# OS / Editor files
+.DS_Store
+.vscode/
+.idea/
